@@ -1,0 +1,32 @@
+{
+  "name": "grok-vision-style-schema",
+  "version": "1.0.0",
+  "description": "Zero-dependency 7-layer visual style extraction prompt, strict JSON validator, and xAI / Grok Vision API payload builder.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/schema.test.mjs"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "vision-ai",
+    "json-schema",
+    "style-extraction",
+    "prompt-engineering",
+    "zero-dependencies"
+  ],
+  "author": "Keith Franklin — Primo IT Tech LLC (Jupiter, FL)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nilknarf1972/grok-vision-style-schema.git"
+  },
+  "homepage": "https://primoittech.com/primomemes/"
+}
